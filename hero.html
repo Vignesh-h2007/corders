@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CORDERS — Smart Tech Platform 3D Scroll Experience</title>
+  <meta name="description" content="CORDERS 3D Apple-Style Scroll Interactive Experience with 300 frames.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Apple-Style Hero Stylesheet -->
+  <link rel="stylesheet" href="stylehero.css">
+</head>
+<body class="apple-theme black-theme">
+
+  <!-- Ambient Glow Effects -->
+  <div class="ambient-light ambient-light-1"></div>
+  <div class="ambient-light ambient-light-2"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- Preloader Screen for 300 Image Sequence -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <img src="public/image/logo.png" alt="CODERS Logo" class="preloader-logo-img">
+      <div class="preloader-bar-bg">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+      <p class="preloader-text" id="preloaderText">Loading 3D Experience (0%)...</p>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR (HEADER) WITH LOGO FROM PUBLIC/IMAGE/LOGO.PNG -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <img src="public/image/logo.png" alt="CODERS Logo" class="brand-logo-img">
+        <span class="brand-badge">3D PRO</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#heroTrack" class="nav-link">3D Showcase</a>
+        <a href="index.html" class="nav-link nav-link-yellow">Enter Platform</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-yellow-sm">
+          <span>Explore Portal</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-menu-dropdown" id="mobileMenu">
+      <a href="#heroTrack" class="nav-link">3D Showcase</a>
+      <a href="index.html" class="nav-link nav-link-yellow">Enter Platform (index.html)</a>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- 1. APPLE-STYLE SCROLL HERO SECTION (300 IMAGE SEQUENCE CANVAS & TRANSPARENT TEXT OVERLAYS) -->
+    <section class="hero-scroll-track" id="heroTrack">
+      <div class="hero-sticky-view" id="heroStickyView">
+        
+        <!-- Frame Canvas Rendering 300 Image Sequence -->
+        <canvas id="heroSequenceCanvas"></canvas>
+        
+        <!-- Scroll-Based Floating Text Overlays (100% Transparent Background, No Blue Box, No Buttons) -->
+        <div class="scroll-text-overlay-container">
+          
+          <!-- Phase 1: Top-Left Position -->
+          <div class="scroll-text-phase phase-top-left phase-1 active" id="phase1">
+            <div class="hero-feature-card text-transparent">
+              <span class="hero-mini-tag">✦ WELCOME TO CORDERS</span>
+              <h2 class="hero-title-scroll">CORDERS</h2>
+              <p class="hero-subquote">"Learn smarter, not harder—where technology meets curiosity."</p>
+              <p class="hero-tagline-scroll">Unlocking human potential through intelligent learning.</p>
+            </div>
+          </div>
+
+          <!-- Phase 2: Bottom-Left Position -->
+          <div class="scroll-text-phase phase-bottom-left phase-2" id="phase2">
+            <div class="hero-feature-card text-transparent">
+              <span class="hero-mini-tag">⚡ FEATURE 01 &bull; NEXT-GEN LEARNING</span>
+              <h2 class="hero-title-scroll">Re-Engineered Education</h2>
+              <p class="hero-subquote">Education re-engineered for the digital age.</p>
+              <p class="hero-tagline-scroll">Accelerated by micro-container execution and real-time synthesis.</p>
+            </div>
+          </div>
+
+          <!-- Phase 3: Top-Right Position -->
+          <div class="scroll-text-phase phase-top-right phase-3" id="phase3">
+            <div class="hero-feature-card text-transparent">
+              <span class="hero-mini-tag">🌐 FEATURE 02 &bull; INSTANT ACCESS</span>
+              <h2 class="hero-title-scroll">One Click Knowledge</h2>
+              <p class="hero-subquote">One click, endless knowledge. Step into the future of learning.</p>
+              <p class="hero-tagline-scroll">Seamlessly integrated smart learning ecosystem.</p>
+            </div>
+          </div>
+
+          <!-- Phase 4: Bottom-Right Position -->
+          <div class="scroll-text-phase phase-bottom-right phase-4" id="phase4">
+            <div class="hero-feature-card text-transparent">
+              <span class="hero-mini-tag">💡 FEATURE 03 &bull; EMPOWERMENT</span>
+              <h2 class="hero-title-scroll">Knowledge Super-Power</h2>
+              <p class="hero-subquote">Knowledge isn't just power anymore—it's your super-power.</p>
+              <p class="hero-tagline-scroll">Unlocking infinite possibilities for developers and creators.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Scroll Indicator Prompt -->
+        <div class="scroll-prompt-indicator">
+          <span class="scroll-text-prompt">Scroll to explore</span>
+          <div class="mouse-scroll-icon">
+            <div class="mouse-wheel"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. END OF ANIMATION SECTION: ONLY YELLOW BUTTON LINKING TO INDEX.HTML -->
+    <section class="section end-animation-section" id="nextSection">
+      <div class="container center-text">
+        <div class="yellow-action-wrapper">
+          <img src="public/image/logo.png" alt="CODERS Logo" class="end-logo-img">
+          <h2 class="end-title">Ready to Upgrade Your Learning Workflow?</h2>
+          <p class="end-subtitle">Join thousands of developers and smart learners today.</p>
+          
+          <a href="index.html" class="btn-yellow-glow">
+            <span>Start Coding Free (Go to index.html)</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <div class="footer-brand">
+        <img src="public/image/logo.png" alt="CODERS Logo" class="footer-logo-img">
+      </div>
+      <p class="copyright-text">&copy; 2026 CODERS. All rights reserved.</p>
+      <a href="index.html" class="footer-link-yellow">Enter Platform &rarr;</a>
+    </div>
+  </footer>
+
+  <script src="heroapp.js"></script>
+</body>
+</html>

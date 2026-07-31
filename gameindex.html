@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CORDERS — Smart Learning Game Menu Hub</title>
+  <meta name="description" content="CORDERS Interactive Smart Learning Game Menu Hub - Stack Game, Rubik's Cube, Sudoku, Speed Math & Logic Puzzles.">
+  <meta name="theme-color" content="#000000">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Game Menu Stylesheet -->
+  <link rel="stylesheet" href="gameindex.css">
+</head>
+<body>
+
+  <!-- FIXED SCROLL-LOCKED CONTINUOUS LOOPING BLUE PARTICLE CANVAS -->
+  <canvas id="game-particle-canvas"></canvas>
+
+  <!-- FOREGROUND PAGE CONTENT WRAPPER -->
+  <div class="page-wrapper">
+
+    <!-- 1. NAVIGATION BAR / DASHBOARD (FIXED WITH BLUR EFFECT) -->
+    <header class="game-navbar">
+      <div class="nav-container">
+        
+        <!-- Left Side: Brand Logo & Title -->
+        <a href="index.html" class="nav-brand">
+          <img src="public/image/logo.png" alt="CORDERS Logo" class="nav-logo-img" onerror="this.src='logo.png'">
+          <span class="nav-brand-title">CORDERS</span>
+        </a>
+
+        <!-- Right Side: Prominent Home Button linking to index.html -->
+        <a href="index.html" class="nav-home-btn">
+          <i class="fa-solid fa-house"></i>
+          <span>Home</span>
+        </a>
+
+      </div>
+    </header>
+
+    <!-- 2. MAIN CONTENT (HERO & GAME MENU GRID) -->
+    <main class="main-content">
+      
+      <!-- Hero Header -->
+      <div class="game-hub-header">
+        <div class="hub-badge">
+          <i class="fa-solid fa-gamepad"></i>
+          <span>Interactive Learning Arena</span>
+        </div>
+        <h1 class="hub-title">SMART LEARNING GAME HUB</h1>
+        <p class="hub-subtitle">
+          Train your brain with interactive logic, spatial reasoning, math challenges, and block-stacking puzzles engineered for smart learners.
+        </p>
+      </div>
+
+      <!-- 3-Column Responsive Game Menu Grid -->
+      <div class="game-grid">
+
+        <!-- Game Card 1: Stack Game -->
+        <div class="game-card">
+          <div>
+            <div class="card-header-icon">🧱</div>
+            <h2 class="card-title">Stack Game</h2>
+            <p class="card-description">
+              Classic timing and balance block-stacking game. Test your focus and spatial alignment as blocks stack sky-high in high-FPS 3D.
+            </p>
+          </div>
+          <a href="game.html" class="btn-play-now">
+            <span>Play Now</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Game Card 2: Rubik's Cube -->
+        <div class="game-card">
+          <div>
+            <div class="card-header-icon">🧊</div>
+            <h2 class="card-title">Rubik's Cube</h2>
+            <p class="card-description">
+              3D logic & spatial reasoning puzzle. Rotate 3D faces and master pattern recognition to solve the iconic Rubik's cube.
+            </p>
+          </div>
+          <button class="btn-play-now" data-game="rubik">
+            <span>Play Now</span>
+            <i class="fa-solid fa-play"></i>
+          </button>
+        </div>
+
+        <!-- Game Card 3: Sudoku -->
+        <div class="game-card">
+          <div>
+            <div class="card-header-icon">🧩</div>
+            <h2 class="card-title">Sudoku</h2>
+            <p class="card-description">
+              Classic number grid logic puzzle. Deduce missing numbers across 9x9 grids to enhance your analytical thinking skills.
+            </p>
+          </div>
+          <button class="btn-play-now" data-game="sudoku">
+            <span>Play Now</span>
+            <i class="fa-solid fa-play"></i>
+          </button>
+        </div>
+
+        <!-- Game Card 4: Weight Puzzle -->
+        <div class="game-card">
+          <div>
+            <div class="card-header-icon">⚖️</div>
+            <h2 class="card-title">Weight Puzzle</h2>
+            <p class="card-description">
+              Balance scale problem-solving challenge. Compare mass, analyze balance weights, and identify defective coins efficiently.
+            </p>
+          </div>
+          <button class="btn-play-now" data-game="weight">
+            <span>Play Now</span>
+            <i class="fa-solid fa-play"></i>
+          </button>
+        </div>
+
+        <!-- Game Card 5: English Fill in the Blanks -->
+        <div class="game-card">
+          <div>
+            <div class="card-header-icon">📝</div>
+            <h2 class="card-title">English Fill in the Blanks</h2>
+            <p class="card-description">
+              Grammar & vocabulary builder. Complete missing contextual sentences, refine vocabulary, and sharpen language mastery.
+            </p>
+          </div>
+          <button class="btn-play-now" data-game="english">
+            <span>Play Now</span>
+            <i class="fa-solid fa-play"></i>
+          </button>
+        </div>
+
+        <!-- Game Card 6: Speed Math Challenge -->
+        <div class="game-card">
+          <div>
+            <div class="card-header-icon">⚡</div>
+            <h2 class="card-title">Speed Math Challenge</h2>
+            <p class="card-description">
+              Solve simple math calculations against a timer. Boost calculation speed, mental arithmetic, and quick reflex decision-making.
+            </p>
+          </div>
+          <button class="btn-play-now" data-game="math">
+            <span>Play Now</span>
+            <i class="fa-solid fa-play"></i>
+          </button>
+        </div>
+
+        <!-- Game Card 7: More Games (Placeholder) -->
+        <div class="game-card placeholder-card">
+          <div>
+            <div class="card-header-icon">🚀</div>
+            <h2 class="card-title">More Games</h2>
+            <p class="card-description">
+              Placeholder card for upcoming games! AI coding battles, physics simulations, and chess strategy bots under development.
+            </p>
+          </div>
+          <button class="btn-play-now btn-disabled" data-game="more">
+            <span>Coming Soon</span>
+            <i class="fa-solid fa-clock"></i>
+          </button>
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- 3. INTERACTIVE GAME MODAL OVERLAY -->
+    <div class="game-modal" id="gameModal">
+      <div class="modal-card">
+        <button class="modal-close-btn" id="closeModalBtn" aria-label="Close Modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h2 class="modal-header-title" id="modalTitle">Game Portal</h2>
+        <div class="modal-body-content" id="modalContent"></div>
+      </div>
+    </div>
+
+    <!-- 4. FOOTER (BUILDER CONTACT & TEAM DETAILS) -->
+    <footer class="game-footer">
+      <div class="footer-container">
+        
+        <div class="footer-top-grid">
+          
+          <!-- Column 1: Brand & Logo -->
+          <div class="footer-brand-col">
+            <div class="footer-logo-group">
+              <img src="public/image/logo.png" alt="CORDERS Logo" class="footer-logo-img" onerror="this.src='logo.png'">
+              <span class="footer-team-name">CORDERS</span>
+            </div>
+            <p class="footer-description">
+              Next-generation smart learning platform empowering students and developers through intelligent tools, interactive games, and continuous curiosity.
+            </p>
+          </div>
+
+          <!-- Column 2: Team Members -->
+          <div>
+            <h3 class="footer-section-title">Development Team</h3>
+            <ul class="team-list">
+              <li class="team-member-item"><i class="fa-solid fa-user-gear"></i> Jinsion Biju</li>
+              <li class="team-member-item"><i class="fa-solid fa-code"></i> Sreehari Vijay</li>
+              <li class="team-member-item"><i class="fa-solid fa-laptop-code"></i> Abhinandu P</li>
+              <li class="team-member-item"><i class="fa-solid fa-wand-magic-sparkles"></i> Vignesh H</li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Institution & Contact -->
+          <div>
+            <h3 class="footer-section-title">Institution & Contact</h3>
+            <p class="college-name">
+              <i class="fa-solid fa-building-columns text-yellow-bright"></i> 
+              College of Engineering Adoor
+            </p>
+            <a href="mailto:vigneshharikumar2007@gmail.com" class="contact-email-link">
+              <i class="fa-solid fa-envelope"></i>
+              <span>vigneshharikumar2007@gmail.com</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom-bar">
+          <p class="copyright-text">&copy; 2026 CORDERS. All rights reserved.</p>
+          <a href="index.html" class="footer-back-link">Return to Home Portal (index.html) &rarr;</a>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="game1.js"></script>
+</body>
+</html>

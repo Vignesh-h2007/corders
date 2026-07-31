@@ -1,0 +1,108 @@
+/* ==========================================================================
+   CORDERS — Smart Tech Platform Stylesheet
+   Color Palette: Pitch Black (#000000), Bright Accent Yellow (#FFE600), Bright Red (#EF4444)
+   ========================================================================== */
+
+/* 1. CUSTOM VARIABLE DEFINITIONS */
+:root {
+  --bg-pitch-black: #000000;
+  --accent-yellow: #FFE600;
+  --accent-yellow-hover: #E6CF00;
+  --accent-red: #EF4444;
+  --text-white: #FFFFFF;
+  --text-muted: #A1A1AA;
+  
+  --font-main: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Orbitron', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* 2. BASE RESET & SCROLL BEHAVIOR */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-pitch-black);
+  color: var(--text-white);
+  font-family: var(--font-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--bg-pitch-black);
+  min-height: 100vh;
+  position: relative;
+}
+
+/* 3. SCROLL-LOCKED CANVAS BACKGROUND */
+#particle-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  background-color: var(--bg-pitch-black);
+}
+
+/* 4. CUSTOM SCROLLBAR STYLING */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-pitch-black);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--accent-yellow), #3B82F6);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-yellow);
+}
+
+/* 5. GLASSMORPHISM & CARD EFFECTS */
+.glass-card {
+  background: rgba(18, 18, 18, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* 6. GLOW ANIMATIONS & UTILITIES */
+@keyframes subtlePulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(255, 230, 0, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(255, 230, 0, 0.45);
+  }
+}
+
+.yellow-glow-pulse {
+  animation: subtlePulse 3s infinite ease-in-out;
+}
+
+@keyframes redWarningPulse {
+  0%, 100% {
+    border-color: rgba(239, 68, 68, 0.4);
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.15);
+  }
+  50% {
+    border-color: rgba(239, 68, 68, 0.8);
+    box-shadow: 0 0 35px rgba(239, 68, 68, 0.35);
+  }
+}
+
+.red-warning-card {
+  animation: redWarningPulse 4s infinite ease-in-out;
+}
+
+/* 7. ACCENT TEXT SELECTION */
+::selection {
+  background-color: var(--accent-yellow);
+  color: #000000;
+}
